@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "title": "POMDP Value-Function Geometry: Complete Claim Audit",
+  "emoji": "🎯",
+  "space_id": null,
+  "paper": null,
+  "tags": [],
+  "updated_at": "2026-07-17T09:01:52+00:00",
+  "root": {
+    "slug": "index",
+    "title": "POMDP Value-Function Geometry: Complete Claim Audit",
+    "file": "pages/index.md",
+    "children": [
+      {
+        "slug": "conclusion",
+        "title": "Conclusion",
+        "file": "pages/conclusion/page.md",
+        "children": []
+      },
+      {
+        "slug": "methods",
+        "title": "Methods",
+        "file": "pages/methods/page.md",
+        "children": []
+      },
+      {
+        "slug": "c1-semi-algebraic-geometry",
+        "title": "C1 — Semi-algebraic geometry",
+        "file": "pages/c1-semi-algebraic-geometry/page.md",
+        "children": []
+      },
+      {
+        "slug": "c2-c4-three-characterizations",
+        "title": "C2–C4 — Three characterizations",
+        "file": "pages/c2-c4-three-characterizations/page.md",
+        "children": []
+      },
+      {
+        "slug": "c5-initial-distribution",
+        "title": "C5 — Initial distribution",
+        "file": "pages/c5-initial-distribution/page.md",
+        "children": []
+      },
+      {
+        "slug": "source-and-scope",
+        "title": "Source and scope",
+        "file": "pages/source-and-scope/page.md",
+        "children": []
+      },
+      {
+        "slug": "negative-controls",
+        "title": "Negative controls",
+        "file": "pages/negative-controls/page.md",
+        "children": []
+      }
+    ]
+  },
+  "agent_view_tokens": 1788,
+  "revision": "1784278912468141014"
+}

@@ -1,0 +1,19 @@
+{
+  "space_id": null,
+  "emoji": "🎯",
+  "created_at": "2026-07-17T09:00:54+00:00",
+  "title": "POMDP Value-Function Geometry: Complete Claim Audit",
+  "paper": {
+    "arxiv_id": "2606.03048",
+    "openreview_id": "l94JabCBGL"
+  },
+  "tags": [
+    "icml2026-repro",
+    "paper-l94JabCBGL"
+  ],
+  "autosync": false,
+  "private": false,
+  "local_dashboards": {},
+  "local_path_artifacts": [],
+  "last_page": "conclusion"
+}

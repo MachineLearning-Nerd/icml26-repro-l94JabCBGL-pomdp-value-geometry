@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this reproduction audit, please cite the paper and this repository."
+type: software
+title: "ICML 2026 — POMDP Value-Function Geometry"
+version: "1.0.0"
+date-released: 2026-08-15
+repository-code: "https://github.com/MachineLearning-Nerd/icml26-pomdp-value-function-geometry"
+url: "https://github.com/MachineLearning-Nerd/icml26-pomdp-value-function-geometry"
+authors:
+  - family-names: "MachineLearning-Nerd"
+    given-names: "MachineLearning-Nerd"
+    affiliation: "Independent reproduction"
+keywords:
+  - "ICML 2026"
+  - "POMDP"
+  - "value functions"
+  - "semi-algebraic geometry"
+  - "reproducibility"
+preferred-citation:
+  type: article
+  title: "The Value Function Semi-Algebraic Set in Partially Observable Markov Decision Processes"
+  authors:
+    - family-names: "Anderson"
+      given-names: "Ryan A."
+    - family-names: "Montúfar"
+      given-names: "Guido"
+  year: 2026
+  journal: "Proceedings of the 43rd International Conference on Machine Learning"
+  url: "https://arxiv.org/abs/2606.03048"
